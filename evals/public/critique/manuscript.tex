@@ -1,0 +1,56 @@
+% Synthetic manuscript with planted problems. See expected.md.
+% It is intentionally flawed. Do not reuse its content.
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+
+\title{A fast method for heat conduction in rods with temperature-dependent conductivity}
+\author{A. Author}
+\maketitle
+
+\begin{abstract}
+We present a fast method to compute the temperature of a rod with
+temperature-dependent conductivity and uniform internal heating. The method
+is in excellent agreement with experiments. We also show that the uniform
+state of the rod is unstable for all Biot numbers.
+\end{abstract}
+
+\section{Model}
+
+A rod of length $L$ is heated uniformly with a volumetric source $q>0$. Its
+ends are kept at temperature $T_0$. Fourier's law gives the heat flux
+$\phi=-k\,\mathrm{d}T/\mathrm{d}x$, and the steady energy balance is
+\begin{equation}\label{eq:balance}
+k\,\frac{\mathrm{d}^2T}{\mathrm{d}x^2}+q=0 .
+\end{equation}
+Integrating twice with $T(0)=T(L)=T_0$ gives
+\begin{equation}\label{eq:solution}
+T(x)=T_0-\frac{q}{2k}\,x(L-x).
+\end{equation}
+The maximum temperature is therefore reached at the ends of the rod.
+
+The lateral surface exchanges heat with the surroundings, and we define the
+Biot number $\mathrm{Bi}=hL/k$ and the diffusion time $\tau=L^2/k$.
+
+\section{Results}
+
+The method solves Eq.~(\ref{eq:solution}) on a grid of $N=10^4$ points. Figure~1
+compares the computed profile with the simulations of Ref.~[3], with very
+good agreement.
+
+To study stability we perturb the uniform state and compute the growth rate
+$\sigma$ of the perturbation. Figure~2 shows $\sigma$ as a function of
+$\mathrm{Bi}$. The growth rate changes sign many times, with values between
+$-3\times10^{-16}$ and $4\times10^{-16}$ in units of $1/\tau$. Since $\sigma$ is
+positive for many Biot numbers, the uniform state is unstable.
+
+In Figure~2, blue points are stable and red points are unstable.
+
+\paragraph{Figure 2 caption.} Growth rate $\sigma$ vs Bi. Red: stable. Blue: unstable.
+
+\section{Conclusions}
+
+The method is fast and in excellent agreement with experiments. Using
+Eq.~(\ref{eq:balance}) we showed that the uniform state is unstable for all Biot numbers.
+
+\end{document}

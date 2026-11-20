@@ -1,0 +1,25 @@
+# Private evaluation material (unpublished manuscripts, referee reports, own .bib).
+# Never commit it. See evals/README.md.
+evals/private/
+
+# Outputs of eval runs
+evals/runs/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# OS
+.DS_Store

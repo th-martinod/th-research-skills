@@ -1,0 +1,22 @@
+{
+  "name": "th-research-skills",
+  "owner": {
+    "name": "Thomas Martinod",
+    "url": "https://github.com/th-martinod"
+  },
+  "metadata": {
+    "description": "Research skills for physics, applied mathematics and engineering."
+  },
+  "plugins": [
+    {
+      "name": "th-research-skills",
+      "source": "./",
+      "description": "Critique, reference audit and step-by-step explanation skills for scientific work.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Thomas Martinod"
+      },
+      "license": "MIT"
+    }
+  ]
+}

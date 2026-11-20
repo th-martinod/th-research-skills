@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these skills in your research, please cite them as below."
+title: "th-research-skills: an open skillset for AI-assisted research in physics, applied mathematics and engineering"
+type: software
+authors:
+  - family-names: Martinod
+    given-names: Thomas
+    affiliation: "Universidad EAFIT"
+repository-code: "https://github.com/th-martinod/th-research-skills"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-20
+keywords:
+  - agent skills
+  - research workflow
+  - peer review
+  - citation audit
+  - scientific writing

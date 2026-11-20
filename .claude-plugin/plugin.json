@@ -1,0 +1,13 @@
+{
+  "name": "th-research-skills",
+  "version": "0.1.0",
+  "description": "An open, replicable skillset for AI-assisted research in physics, applied mathematics and engineering: critique, reference audit and step-by-step explanation.",
+  "author": {
+    "name": "Thomas Martinod",
+    "url": "https://th-martinod.github.io"
+  },
+  "homepage": "https://github.com/th-martinod/th-research-skills",
+  "repository": "https://github.com/th-martinod/th-research-skills",
+  "license": "MIT",
+  "keywords": ["research", "physics", "applied-mathematics", "peer-review", "citations", "latex"]
+}

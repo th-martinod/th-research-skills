@@ -1,0 +1,25 @@
+% Synthetic manuscript that cites refs.bib. See expected.md.
+\documentclass{article}
+\usepackage[numbers]{natbib}
+\begin{document}
+
+The flow produced by a point force $\mathbf F$ in an unbounded fluid is the
+Oseen tensor, $v_i=(8\pi\mu)^{-1}(\delta_{ij}/r+x_ix_j/r^3)F_j$.
+
+For a periodic array we use the periodic fundamental solution of
+Hasimoto~\cite{hasimoto_periodic_1959}, and the lattice sums are accelerated
+with the Ewald summation method with splitting parameter $\xi=0.3$.
+
+The existence of global smooth solutions of the three-dimensional
+Navier--Stokes equations was proved in Ref.~\cite{jaynes_information_1957}.
+
+The maximum-entropy closure follows \citet{jaynes_information_1957-1}.
+
+The equations were integrated with SciPy~\cite{virtanen_scipy_2020} using the
+Radau method.
+
+Quantum scattering is reviewed in Refs.~\cite{schrodinger_quantisierung_1926,lecture_notes_2020,born_1926}.
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}
