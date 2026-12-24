@@ -131,6 +131,11 @@ For every critical citation, and for important ones when time allows:
 5. For classics, check that the cited work actually contains the result (results
    are often attributed to the wrong classic, or to a textbook that only repeats them).
 
+6. Check every attribution of a specific item (an equation, a value, a figure, a
+   condition of validity), not only the general claim: find where in the source it
+   appears and report the equation, table or page. If only the abstract was read,
+   say "abstract only" next to the verdict.
+
 Never claim a source supports something you did not read. "Could not verify"
 is an honest and useful answer.
 

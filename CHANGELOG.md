@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- New skills: `idea-check`, `physics-check`, `math-check`, `tikz-figures`, `humanize`, `companion`.
+- `reference-audit`: check each specific attribution and say when only the abstract was read.
+
 ## 0.1.0 (2026-11-20)
 
 First version.

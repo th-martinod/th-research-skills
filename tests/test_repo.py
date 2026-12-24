@@ -45,7 +45,9 @@ def frontmatter(path: pathlib.Path) -> dict[str, str]:
 
 
 def test_there_are_skills():
-    assert {p.name for p in SKILLS} >= {"critique", "reference-audit", "explain"}
+    assert {p.name for p in SKILLS} >= {"critique", "reference-audit", "explain", "idea-check",
+                                        "physics-check", "math-check", "tikz-figures",
+                                        "humanize", "companion"}
 
 
 @pytest.mark.parametrize("skill", SKILLS, ids=lambda p: p.name)

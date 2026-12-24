@@ -14,6 +14,12 @@ with evaluation cases that anyone can rerun.
 | [`critique`](skills/critique/SKILL.md) | Referee-style critique of a paper, section, proof, derivation or figure. Dry and direct, a prioritized list of problems in the chat, each with location, why it matters and what would settle it. Hypotheses, scope and physical sense are checked explicitly. |
 | [`reference-audit`](skills/reference-audit/SKILL.md) | Audits a `.bib` (Zotero export, never modified) against the `.tex`: wrong or missing DOIs, duplicates, damaged entries, retractions, citations that do not support their claim, missing citations. Classifies each citation by role (load-bearing, data source, method, standard result, comparison, novelty contrast, ...) and criticality. Includes a dependency-free checker script. |
 | [`explain`](skills/explain/SKILL.md) | Explains a result or paper from outside your specialty at three levels (idea, mechanism, full derivation). Keeps the source's notation, no theorem scaffolding, concrete examples first. Output as a LaTeX fragment. |
+| [`idea-check`](skills/idea-check/SKILL.md) | Does the manuscript or plan answer its own question? Drift, surplus work, missing results, overreach. No algebra. |
+| [`physics-check`](skills/physics-check/SKILL.md) | Mechanism in words, signs, limits, symmetries, magnitudes, conservation, realism of hypotheses. Returns a verdict, never edits. |
+| [`math-check`](skills/math-check/SKILL.md) | Independent rederivation, units, SymPy, limits, convergence, independent tests. Returns a verdict, never edits. |
+| [`tikz-figures`](skills/tikz-figures/SKILL.md) | TikZ schematics, compiled and inspected as images. |
+| [`humanize`](skills/humanize/SKILL.md) | Plain, direct prose with the meaning unchanged. |
+| [`companion`](skills/companion/SKILL.md) | Explained version of a paper with every derivation step. |
 
 ## Install
 
